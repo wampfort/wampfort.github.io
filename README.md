@@ -1,1 +1,3 @@
-# wampfort.github.io
+   - Home: "Cycling Content Studio is a personal desktop tool that prepares my own cycling videos and uploads them to my own TikTok account as drafts."
+   - Terms: "This tool is for my personal use only. It uploads videos I made myself to my own TikTok account as drafts, which I review and publish by hand in the TikTok app. It is not offered to other users. Use of TikTok through this tool follows TikTok's Terms of Service."
+   - Privacy: "This tool runs on my own computer. It stores the TikTok sign-in token only on that computer. It does not collect, store or share any personal data of other people. Contact: <an email address you are happy to show publicly>."
